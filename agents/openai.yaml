@@ -1,0 +1,4 @@
+interface:
+  display_name: "发布会概念片导演"
+  short_description: "从产品资料到发布会成片，编排三维镜头、品牌动效与声音并验证导出"
+  default_prompt: "请用 $product-launch-film 读懂项目资料，按品牌视觉做一支 30 秒以内的发布会概念片，直接交付 MP4 和可编辑源码。"
